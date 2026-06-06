@@ -1,4 +1,4 @@
-## master script for "Uncovering the evolutionary history of composite bow in North America"
+## master script for "Uncovering the evolutionary history of the composite bow in North America"
 ## includes phylogenetic reconstructions, multilevel modeling 
 ## as well as the code for all figures in the main text and SI
 
